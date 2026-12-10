@@ -197,6 +197,23 @@ Scale figures to 13,509 nodes are recorded in the parent engine's
 distributed, so treat them as our measurements rather than something you can
 re-run; the C101 fixtures, by contrast, ship with the parent repository.
 
+## Quantum hardware, graded the same way
+
+The parent engine's integer referee also grades answers from quantum
+processors. On 9 and 10 December 2026 it graded 16 result files from two IBM
+Heron r2 processors, ibm_marrakesh and ibm_kingston, run on the IBM Quantum
+Open Plan. For each file it recomputed every energy from the problem's integer
+coefficients, checked the optimum by exhaustive search and sealed the verdict
+with SHA-256. The seals were identical on Windows and Linux, and an
+independent Python checker agreed with every report. The rule is the one this
+repository applies to schedules: a quantum chip is one more untrusted
+proposer, and the referee decides.
+
+No quantum advantage is claimed: the classical engine solves each of those
+problems exactly. IBM did not review or endorse these results. The result
+files and that referee live in the parent engine and are not distributed
+here, so treat them as our measurements.
+
 ## Licence
 
 Dual-licensed: **AGPL-3.0-or-later** (see [LICENSE](LICENSE)) or a
