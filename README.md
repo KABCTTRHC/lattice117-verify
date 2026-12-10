@@ -200,9 +200,9 @@ re-run; the C101 fixtures, by contrast, ship with the parent repository.
 ## Quantum hardware, graded the same way
 
 The parent engine's integer referee also grades answers from quantum
-processors. On 9 and 10 December 2026 it graded 16 result files from two IBM
-Heron r2 processors, ibm_marrakesh and ibm_kingston, run on the IBM Quantum
-Open Plan. For each file it recomputed every energy from the problem's integer
+processors. On 9 and 10 December 2026 it graded 37 result files from three
+runs on two IBM Heron r2 processors, ibm_marrakesh and ibm_kingston, on the
+IBM Quantum Open Plan. For each file it recomputed every energy from the problem's integer
 coefficients, checked the optimum by exhaustive search and sealed the verdict
 with SHA-256. The seals were identical on Windows and Linux, and an
 independent Python checker agreed with every report. The rule is the one this
